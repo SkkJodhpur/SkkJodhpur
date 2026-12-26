@@ -1,4 +1,4 @@
-<!-- SHAILESH KUMAR KHANCHANDANI | Enterprise AI Leader | README v3 -->
+<!-- SHAILESH KUMAR KHANCHANDANI | Enterprise AI, Technical Delivery & Security | README v4 -->
 
 <a id="top"></a>
 
@@ -8,25 +8,27 @@
 
 # Shailesh Kumar Khanchandani
 
-**Enterprise AI • GenAI • Product & Delivery Leadership**
+**Enterprise AI • GenAI & Agentic Engineering • Product & Program Delivery • Application Security**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=Enterprise+AI+Transformation+Leader;LLM+%7C+RAG+%7C+Agentic+AI+%7C+MCP;AI+Program+%26+Product+Delivery;Educator+%7C+Researcher+%7C+Technical+Leader"/>
+<img alt="AI and technology leadership" src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=Enterprise+AI+Transformation+Leader;LLM+%7C+RAG+%7C+Agentic+AI+%7C+MCP;AI+Product+%26+Technical+Program+Delivery;Application+Security+%7C+Secure+SDLC+%7C+DevSecOps;Educator+%7C+Researcher+%7C+Technical+Leader"/>
 
 <p>
-<a href="https://www.linkedin.com/in/ershaileshkumarkhanchandani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:skk.jodhpur@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://skkjodhpur.com"><img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://orcid.org/0000-0003-4510-2193"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/></a>
-<a href="https://wa.me/918946864160"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/ershaileshkumarkhanchandani"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:skk.jodhpur@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.skkjodhpur.com"><img alt="Website" src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://huggingface.co/skkjodhpur"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/></a>
+<a href="https://orcid.org/0000-0003-4510-2193"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/></a>
+<a href="https://wa.me/918946864160"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=SkkJodhpur&label=Profile%20Views&style=flat-square&color=2563EB"/>
-<img src="https://img.shields.io/github/followers/SkkJodhpur?style=flat-square&color=0EA5E9&labelColor=111827"/>
-<img src="https://img.shields.io/badge/Open%20To-Enterprise%20AI%20Consulting-2563EB?style=flat-square"/>
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=SkkJodhpur&label=Profile%20Views&style=flat-square&color=2563EB"/>
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/SkkJodhpur?style=flat-square&color=0EA5E9&labelColor=111827"/>
+<img alt="Available for opportunities" src="https://img.shields.io/badge/Open%20To-AI%20%26%20Technical%20Leadership-2563EB?style=flat-square"/>
+<img alt="Immediate joiner" src="https://img.shields.io/badge/Availability-Immediate%20Joiner-059669?style=flat-square"/>
 
 <br/><br/>
 
-**[About](#about) • [Impact](#impact) • [Platforms](#platforms) • [Architecture](#architecture) • [Stack](#stack) • [Career](#career) • [Research](#research) • [Contact](#contact)**
+**[About](#about) • [Impact](#impact) • [Platforms](#platforms) • [Architecture](#architecture) • [Security](#security) • [Stack](#stack) • [Career](#career) • [Research](#research) • [Contact](#contact)**
 
 </div>
 
@@ -34,17 +36,17 @@
 <h2 align="center"><img alt="ABOUT" src="https://img.shields.io/badge/ABOUT-2563EB?style=for-the-badge"/></h2>
 
 > [!NOTE]
-> **12+ years** in enterprise software, **4+ years** focused on LLM, RAG and agentic AI, delivering for Manufacturing, Automotive, Education, Finance and Enterprise SaaS.
+> **12+ years** in enterprise software and technology delivery, including **4+ years** focused on AI, LLM, RAG and agentic systems across Manufacturing, Automotive, Education, Finance and Enterprise SaaS.
 
-I design, deliver and scale **enterprise-grade AI ecosystems** that solve real business problems. My work sits where **architecture, product strategy, engineering leadership and delivery** meet.
+I design, deliver and scale **enterprise-grade AI and software ecosystems** that solve real business problems. My work combines **hands-on AI engineering, product strategy, solution architecture, application security and end-to-end delivery leadership**.
 
 | 🏗 What I Build | 🧭 What I Lead |
 |---|---|
-| Enterprise AI platforms & copilots | Enterprise AI strategy |
-| Agentic & multi-agent workflows | Product roadmaps & releases |
-| Enterprise RAG & knowledge systems | Agile program delivery |
-| Integration platforms (SAP, CRM) | Cross-functional teams (40+ engineers) |
-| AI analytics & SaaS products | Stakeholder & executive reporting |
+| Enterprise AI platforms & copilots | Enterprise AI strategy & adoption |
+| Agentic workflows, AI gateways & LLM integrations | Product roadmaps & release readiness |
+| Enterprise RAG & knowledge systems | Agile program delivery & PMO governance |
+| Integration platforms (SAP, CRM & APIs) | Cross-functional teams (up to 40 people) |
+| AI analytics & secure SaaS products | Stakeholder management & security-informed delivery |
 
 <a id="impact"></a>
 <h2 align="center"><img alt="IMPACT" src="https://img.shields.io/badge/IMPACT-059669?style=for-the-badge"/></h2>
@@ -72,6 +74,7 @@ I design, deliver and scale **enterprise-grade AI ecosystems** that solve real b
 
 ### 🏢 S One
 **Sales & Distribution Platform**
+
 Multi-tenant field-sales ecosystem: dealers, leads, orders, SAP sync, GPS attendance, dashboards.
 <br/>`Java` `Spring Boot` `Next.js` `SAP CPI` `PostgreSQL` `AWS`
 
@@ -80,8 +83,9 @@ Multi-tenant field-sales ecosystem: dealers, leads, orders, SAP sync, GPS attend
 
 ### 🚗 Agentic F&I Automation
 **Finance & Insurance AI**
-Multi-agent lead routing and workflow orchestration. **65% faster lead processing.**
-<br/>`Java` `Angular` `AI Agents`
+
+Multi-agent lead routing and workflow orchestration. **65% faster lead processing.** Contributed to an XGBoost-based finance provider recommendation use case.
+<br/>`Java` `Angular` `AI Agents` `XGBoost`
 
 </td>
 </tr>
@@ -90,6 +94,7 @@ Multi-agent lead routing and workflow orchestration. **65% faster lead processin
 
 ### 🧠 Enterprise RAG Platform
 **Knowledge Intelligence**
+
 Natural-language enterprise search with knowledge graph and citation engine.
 <br/>`Python` `FastAPI` `LangChain` `LlamaIndex`
 
@@ -98,6 +103,7 @@ Natural-language enterprise search with knowledge graph and citation engine.
 
 ### 💬 WhatsApp AI Assistant
 **Conversational AI**
+
 Memory-aware chat, CRM integration, workflow execution, human escalation.
 <br/>`Gemini` `LangChain` `Twilio`
 
@@ -106,18 +112,60 @@ Memory-aware chat, CRM integration, workflow execution, human escalation.
 <tr>
 <td valign="top">
 
-### 🤖 AutoCar AI
-**Autonomous SDLC**
-Requirements → JIRA → AI coding agents → Tests → GitHub Actions → Deploy.
-<br/>`Golang` `React` `JIRA APIs`
+### ⚡ Luminous AI Engine
+**Agentic Workflow & Orchestration**
+
+Contributed to multi-LLM integration, database-driven Golden Queries, tool execution, API data validation, Human-in-the-Loop (HITL) feedback and prompt-level guardrails.
+<br/>`LLMs` `Tool Calling` `RBAC` `HITL`
 
 </td>
 <td valign="top">
 
+### 🌐 Vidura Translate
+**Multilingual AI Platform**
+
+Contributed to LLM-provider connectors, translation memory, glossary matching, caching and translation-quality workflows.
+<br/>`Python` `FastAPI` `Redis` `PostgreSQL` `LLMs`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🔐 Vidura Security
+**Application & Mobile Security Validation**
+
+Worked on SAST, DAST, dependency scanning, OWASP and CWE-based security validation, mobile data protection and root/jailbreak detection to support secure product delivery.
+<br/>`MobSF` `SonarQube` `Checkmarx` `OWASP ZAP` `Burp Suite` `Snyk`
+
+</td>
+<td valign="top">
+
+### 🤖 AutoCar AI
+**Autonomous SDLC**
+
+Requirements → Jira → AI coding agents → Tests → GitHub Actions → Deploy.
+<br/>`Golang` `React` `Jira APIs`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 ### 💡 Sales AI
 **Sales Intelligence**
+
 KPI dashboards, predictive analytics and dealer insights.
 <br/>`Python` `FastAPI` `React`
+
+</td>
+<td valign="top">
+
+### 🎙 VIGYAN AI
+**AI Gateway & Agentic/Voice AI Foundation**
+
+Reusable AI-provider connectivity, workflow orchestration, voice and conversational AI architecture.
+<br/>`Python` `FastAPI` `LiveKit` `STT/TTS` `AI Gateway`
 
 </td>
 </tr>
@@ -153,42 +201,103 @@ flowchart TB
     A --> V[("Vector DB + Redis")]
     A --> D[("PostgreSQL • MongoDB")]
     M --> E["SAP • Salesforce • Zoho"]
-    D --> CL["AWS Cloud"]
+    D --> CL["Cloud Infrastructure"]
+    S["Security & Governance<br/>RBAC • Data Protection • HITL • Guardrails"] -.-> G
+    S -.-> A
+    S -.-> M
+    CI["Secure SDLC<br/>SAST • DAST • SCA • Remediation"] -.-> M
 ```
+
+<a id="security"></a>
+<h2 align="center"><img alt="APPLICATION SECURITY & GOVERNANCE" src="https://img.shields.io/badge/APPLICATION%20SECURITY%20%26%20GOVERNANCE-DC2626?style=for-the-badge"/></h2>
+
+> [!NOTE]
+> **Security-informed engineering:** experience in application and mobile security validation, vulnerability analysis, secure product delivery, AI guardrails and sensitive-data protection.
+
+<div align="center">
+<img alt="OWASP" src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white"/>
+<img alt="SonarQube" src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white"/>
+<img alt="Checkmarx" src="https://img.shields.io/badge/Checkmarx-54B848?style=flat-square"/>
+<img alt="Burp Suite" src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square"/>
+<img alt="OWASP ZAP" src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=flat-square"/>
+<img alt="MobSF" src="https://img.shields.io/badge/MobSF-2563EB?style=flat-square"/>
+<img alt="Snyk" src="https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk&logoColor=white"/>
+<img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
+</div>
+
+| Security Domain | Hands-on Experience |
+|---|---|
+| **SAST — Static Application Security Testing** | SonarQube, Checkmarx |
+| **DAST — Dynamic Application Security Testing** | OWASP ZAP, Burp Suite |
+| **Mobile Application Security** | MobSF, root/jailbreak detection, mobile data protection |
+| **API Security & Validation** | Postman, Burp Suite, API data verification |
+| **SCA — Software Composition Analysis** | Snyk, OWASP Dependency-Check |
+| **Secure SDLC & Vulnerability Management** | OWASP Top 10, CWE, vulnerability assessment and remediation |
+| **AI Security & Governance** | Prompt-level controls, Human-in-the-Loop, RBAC, sensitive-data protection before LLM processing |
+
+<details>
+<summary><b>🛡 Additional security tools & framework familiarity</b></summary>
+<br/>
+
+| Security Domain | Tools / Frameworks |
+|---|---|
+| Mobile Security | JADX |
+| API Security | OWASP API Security Top 10 |
+| Dependency Security | Dependabot |
+| Container Security | Trivy, Grype, Docker Scout |
+| Secret Detection | Gitleaks |
+| Cloud Security | AWS Security Hub, GuardDuty, Microsoft Defender for Cloud |
+| Vulnerability Management | Nessus, Qualys, Rapid7 |
+| Identity & Access Management | AWS IAM, Keycloak, Microsoft Entra ID |
+| AI & LLM Security | OWASP Top 10 for LLM Applications, MITRE ATLAS, NIST AI RMF |
+| Security & Compliance Frameworks | ISO 27001, SOC 2, GDPR, NIST CSF |
+
+</details>
 
 <a id="stack"></a>
 <h2 align="center"><img alt="TECH STACK" src="https://img.shields.io/badge/TECH%20STACK-EA580C?style=for-the-badge"/></h2>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,typescript,go,nodejs,spring,fastapi,react,nextjs,angular,tailwind,aws,docker,kubernetes,postgres,mongodb,redis,githubactions,jenkins,git&perline=10"/>
+<img alt="Technology stack" src="https://skillicons.dev/icons?i=python,java,typescript,go,nodejs,spring,fastapi,react,nextjs,angular,tailwind,aws,docker,kubernetes,postgres,mongodb,redis,githubactions,jenkins,git&perline=10"/>
 </div>
 
 <details open>
-<summary><b>🤖 AI / GenAI</b></summary>
+<summary><b>🤖 AI / GenAI & Agentic Engineering</b></summary>
+<br/>
 
-OpenAI • Azure OpenAI • Gemini • Claude • LangChain • LangGraph • LlamaIndex • CrewAI • AutoGen • MCP • Hugging Face • Fine-tuning • Vector Search
+OpenAI • Azure OpenAI • Gemini • Claude • LangChain • LangGraph • LlamaIndex • CrewAI • AutoGen • MCP • Hugging Face • PyTorch • Transformers • Ollama • LoRA/PEFT • Fine-tuning • Vector Search • RAG • Tool Calling • Multi-LLM Orchestration
+
+**AI Platform Familiarity:** Amazon Bedrock AgentCore • AI Gateways • Agentic Infrastructure
+
 </details>
 
 <details>
 <summary><b>⚙️ Backend, Frontend & Data</b></summary>
+<br/>
 
-**Backend:** Spring Boot • FastAPI • Flask • Node.js • REST • GraphQL • OAuth2 • JWT
-**Frontend:** React • Next.js • Angular • TypeScript • Tailwind CSS
+**Backend:** Spring Boot • FastAPI • Flask • Node.js • REST • GraphQL • OAuth2 • JWT  
+**Frontend:** React • Next.js • Angular • TypeScript • Tailwind CSS  
 **Data:** PostgreSQL • MySQL • SQL Server • MongoDB • Redis • Neo4j • Pinecone • Qdrant • ChromaDB
+
 </details>
 
 <details>
 <summary><b>☁️ Cloud, DevOps & Integration</b></summary>
+<br/>
 
-**Cloud:** AWS (EC2, ECS, ECR, RDS, S3, CloudFront) • GCP • Docker • Kubernetes • Terraform
-**DevOps:** Git • GitHub Actions • Jenkins • CI/CD • DevSecOps
+**Cloud:** AWS (EC2, ECS, ECR, RDS, S3, CloudFront) • GCP • Docker • Kubernetes • Terraform  
+**DevOps:** Git • GitHub Actions • Jenkins • CI/CD • DevSecOps • Secure SDLC  
 **Integration:** SAP CPI • Salesforce • Zoho CRM • Kafka • RabbitMQ • Twilio • WhatsApp APIs • Webhooks
+
 </details>
 
 <details>
 <summary><b>🧰 Delivery, Design & AI IDEs</b></summary>
+<br/>
 
-Jira • Confluence • Trello • MS Planner • Figma • Adobe XD • Cursor • Trae • Lovable
+**Delivery:** Agile • Scrum • PMO • Program Management • RAID • Release Management • UAT  
+**Tools:** Jira • Confluence • Trello • MS Planner • Figma • Adobe XD • Cursor • Trae • Lovable
+
 </details>
 
 <a id="career"></a>
@@ -196,14 +305,16 @@ Jira • Confluence • Trello • MS Planner • Figma • Adobe XD • Cursor 
 
 | Period | Role | Company | Focus |
 |---|---|---|---|
-| **Aug 2025 – Now** | AI Product & Delivery Manager | **Vishleshan Software Solutions** | S One, F&I AI, RAG, WhatsApp AI, eDukaan |
+| **Aug 2025 – Nov 2026** | AI Product & Delivery Manager / Project Manager | **Vishleshan Software Solutions** | S One, F&I AI, Luminous AI Engine, Vidura AI & Translate, Application Security, RAG, WhatsApp AI, eDukaan |
 | **Sep 2024 – Jul 2025** | Senior Project Manager | **Edulab Edutech** | University ERP, LMS, CET, biometric attendance |
 | **Jul 2021 – Jul 2024** | Senior Associate Project Manager | **CHIRPN IT Solutions** | AutoCar AI, Sportly, Salesforce, Agile delivery |
 
 <details>
 <summary><b>Earlier roles</b></summary>
+<br/>
 
 Technical Lead (Utkarsh Classes) • Buyer Coordination & E-Commerce • Business Development & Technical Support • Senior Data Analyst
+
 </details>
 
 <a id="research"></a>
@@ -212,29 +323,34 @@ Technical Lead (Utkarsh Classes) • Buyer Coordination & E-Commerce • Busines
 | 📘 Publication | Venue |
 |---|---|
 | Harnessing Artificial Intelligence to Ensure Diverse Global Teams | Elsevier, ISBN `9780443341359` |
-| Comparative Analysis of MANET Routing Protocols Using NS-3 | IJSREM, DOI `10.55041/ijsrem30773` |
-| Small Language Models for Real-World AI | Research on SLMs & hybrid AI |
+| Comparative Analysis of MANET Routing Protocols Using NS-3 | IJSREM, DOI [10.55041/ijsrem30773](https://doi.org/10.55041/ijsrem30773) |
+| Small Language Models for Real-World AI: A Hybrid Review Framework for Enterprise & Educational Deployments | IJSDR, February 2026 |
+
+**Education:** M.E. (Honours), Computer Science Engineering • B.Tech., Computer Science Engineering
 
 **Faculty:** MBM University Jodhpur • HSNC University Mumbai • IAQS Institute Mumbai
 
 <details>
-<summary><b>🏆 Certifications</b></summary>
+<summary><b>🏆 Certifications & Professional Development</b></summary>
+<br/>
 
-PMP® Training (PMI) • Google Generative AI • Gemini AI (Google Cloud) • IBM AI • Neo4j & LLM Fundamentals • LangChain & LlamaIndex (iNeuron) • Intel AI For All • AWS DevOps • Responsible AI (LinkedIn Learning)
+PMP® Training (PMI preparation) • Google Generative AI • Gemini AI (Google Cloud) • IBM AI • Neo4j & LLM Fundamentals • LangChain & LlamaIndex (iNeuron) • Intel AI For All • AWS for DevOps • Responsible AI (LinkedIn Learning)
+
 </details>
 
-<h2 align="center"><img alt="NOW" src="https://img.shields.io/badge/NOW%20%26%20OPEN%20TO-CA8A04?style=for-the-badge"/></h2>
+<h2 align="center"><img alt="NOW & OPEN TO" src="https://img.shields.io/badge/NOW%20%26%20OPEN%20TO-CA8A04?style=for-the-badge"/></h2>
 
 - [x] Enterprise GenAI platforms & agentic systems
 - [x] Enterprise RAG and AI copilots
+- [x] Application security assessment & security-informed product delivery
 - [ ] Small Language Models, AI governance, evaluation frameworks (research)
 
 > [!TIP]
-> Open to **enterprise AI consulting**, product architecture, modernization, guest lectures and research collaboration.
+> Open to **AI Product Management, AI Program Management, Technical Project Management, Solutions Architecture, AI Engineering, Forward-Deployed Engineering and enterprise AI consulting**, as well as modernization, guest lectures and research collaboration.
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SkkJodhpur&theme=tokyonight&hide_border=true"/>
+<img alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=SkkJodhpur&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -243,10 +359,10 @@ PMP® Training (PMI) • Google Generative AI • Gemini AI (Google Cloud) • I
 
 <div align="center">
 
-*Technology creates value only when it empowers people, simplifies complexity, and transforms businesses at scale.*
+*Technology creates value only when it empowers people, simplifies complexity, and transforms businesses securely at scale.*
 
-<a href="mailto:skk.jodhpur@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/ershaileshkumarkhanchandani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:skk.jodhpur@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/ershaileshkumarkhanchandani"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0B1220,50:2563EB,100:38BDF8&section=footer"/>
 
